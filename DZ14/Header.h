@@ -1,0 +1,1 @@
+void replaceNegative(int* a, int n);
